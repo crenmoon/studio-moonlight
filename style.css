@@ -156,3 +156,12 @@ body:not(.policy) .hero h1 {font-size:clamp(44px,5.5vw,86px);letter-spacing:-.04
   .game-card {min-height:290px;padding:24px}
   .card-art {height:75px;font-size:46px}
 }
+
+/* Game artwork and opt-in trailers. */
+.game-image {display:block;width:calc(100% + 60px);height:auto;aspect-ratio:16/9;object-fit:cover;margin:18px -30px 20px}
+.game-card.terrarium .game-image {object-position:70% center}
+.game-video {margin-top:15px;padding-top:13px;border-top:1px solid #ffffff28}
+.game-video summary {cursor:pointer;color:#f8ebd3;font-size:14px;font-weight:600}
+.game-video summary:hover {color:var(--gold)}
+.game-video video {display:block;margin-top:12px;width:100%;max-height:360px;background:#07131d;border-radius:6px}
+@media(max-width:730px) {.game-image {width:calc(100% + 48px);margin:16px -24px 18px}}
