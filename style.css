@@ -169,3 +169,9 @@ body:not(.policy) .hero h1 {font-size:clamp(44px,5.5vw,86px);letter-spacing:-.04
 .game-card.haru {background:linear-gradient(155deg,#594739,#332d32 58%,#182937)}
 .game-card.haru .haru-image {object-fit:contain;background:#152734;object-position:center}
 .game-card .access-note {font-size:12px;color:#bdcbd0;margin-top:8px}
+
+.haru-scene {position:relative;aspect-ratio:5/4;overflow:hidden;background:#8dcbfc url("media/haru-hero/haru-sky-cycle.png") center 33.33%/auto 400%}
+.haru-scene img {position:absolute;max-width:none}
+.haru-scene .haru-scene-room {inset:0;width:100%}
+.haru-scene .haru-scene-person {height:46%;bottom:9.5%;left:32%}
+.haru-scene .haru-scene-cat {height:25%;left:57%;bottom:21%;transform:scaleX(-1)}
