@@ -165,3 +165,7 @@ body:not(.policy) .hero h1 {font-size:clamp(44px,5.5vw,86px);letter-spacing:-.04
 .game-video summary:hover {color:var(--gold)}
 .game-video video {display:block;margin-top:12px;width:100%;max-height:360px;background:#07131d;border-radius:6px}
 @media(max-width:730px) {.game-image {width:calc(100% + 48px);margin:16px -24px 18px}}
+
+.game-card.haru {background:linear-gradient(155deg,#594739,#332d32 58%,#182937)}
+.game-card.haru .haru-image {object-fit:contain;background:#152734;object-position:center}
+.game-card .access-note {font-size:12px;color:#bdcbd0;margin-top:8px}
